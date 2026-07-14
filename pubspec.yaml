@@ -1,0 +1,79 @@
+name: mipripity_mobile
+description: Mipripity - Property Marketplace & Investment Platform
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  cached_network_image: ^3.3.1
+  provider: ^6.1.1
+  supabase_flutter: ^2.3.4
+  google_sign_in: ^6.2.2
+  shared_preferences: ^2.2.2
+  image_picker: ^1.0.7
+  file_picker: ^8.1.7
+  http: ^1.2.0
+  intl: ^0.19.0
+  url_launcher: ^6.2.4
+  webview_flutter: ^4.4.2
+  video_player: ^2.8.2
+  chewie: ^1.7.5
+  geolocator: ^13.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/icons/verification screen/
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Poppins-ExtraBold.ttf
+          weight: 800
+        - asset: assets/fonts/Poppins-Light.ttf
+          weight: 300
+        - asset: assets/fonts/Poppins-Italic.ttf
+          style: italic
+        - asset: assets/fonts/Poppins-BoldItalic.ttf
+          weight: 700
+          style: italic
+
+
+# Launcher Icons Configuration
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/logo512.png"
+  min_sdk_android: 21
+  web:
+    generate: true
+    image_path: "assets/icons/logo512.png"
+    background_color: "#ffffff"
+    theme_color: "#1a5f7a"
+  windows:
+    generate: true
+    image_path: "assets/icons/logo512.png"
+    icon_size: 48
+  macos:
+    generate: true
+    image_path: "assets/icons/logo512.png"
